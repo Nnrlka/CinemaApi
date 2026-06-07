@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = CinemaApi
+build_property.ProjectDir = C:\Users\autku\Downloads\cinema-api-master\CinemaApi\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
